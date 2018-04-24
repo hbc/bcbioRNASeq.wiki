@@ -1,1 +1,1 @@
-Welcome to the bcbioRNASeq wiki!
+http://bioinformatics.sph.harvard.edu/bcbioRNASeq
