@@ -8,10 +8,7 @@ Title: TRAVIS BIOCONDUCTOR CACHE
 Description: TRAVIS BIOCONDUCTOR CACHE
 Version: 0.0.9000
 Depends:
-    R (>= 3.4),
-    SummarizedExperiment
+    R (>= 3.4)
 Imports:
-    BiocGenerics,
-    GenomicFeatures,
-    S4Vectors
+    DESeq2
 ```
